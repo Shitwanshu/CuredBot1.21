@@ -1,0 +1,24 @@
+name: CursePvpSpecialPvpBot
+version: 1.0.0
+main: com.cursepvp.CursePvpBot
+api-version: 1.20
+author: YourName
+description: CursePvpSpecialPvpBot - Advanced PvP bot with enchantment GUI and shield usage
+
+commands:
+  bot:
+    description: Opens the CursePvpSpecialPvpBot enchantment GUI
+    usage: /bot
+    permission: cursepvpbot.use
+  summonbot:
+    description: Summons the CursePvpSpecialPvpBot NPC
+    usage: /summonbot
+    permission: cursepvpbot.summon
+
+permissions:
+  cursepvpbot.use:
+    description: Allows using the bot command
+    default: true
+  cursepvpbot.summon:
+    description: Allows summoning the bot
+    default: op
